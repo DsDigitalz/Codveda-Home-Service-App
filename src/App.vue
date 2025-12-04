@@ -1,15 +1,11 @@
 <template>
   <div>
-<h1 class="bg-red">Time</h1>
+    <TopNavbar />
   </div>
 </template>
 
-<script>
-  export default {
-    
-  }
+<script setup>
+import TopNavbar from "./components/TopNavbar.vue";
 </script>
 
-<style lang="scss" scoped>
-
-</style>
+<style lang="scss" scoped></style>

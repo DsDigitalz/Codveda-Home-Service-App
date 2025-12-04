@@ -1,8 +1,8 @@
 <template>
-  <div class="flex items-center justify-between px-4 md:px-6 py-3 bg-white text-gray-600 border-b">
+  <div class="flex items-center justify-between px-4 md:px-6 py-3 bg-white text-gray-400 border-b">
     
-    <div class="flex items-center gap-2 w-1/3">
-      <i-mdi-phone class="w-4 h-4 text-gray-600" />
+    <div class="flex items-center gap-2 w-1/3 text-gray-600">
+      <i-mdi-phone class="w-4 h-4 " />
       <span class="font-bold text-sm">
         <a href="tel:8886175894" class="hover:text-blue-600">(888) 617-5894</a>
       </span>
